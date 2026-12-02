@@ -4,6 +4,8 @@ A three-tier VPC (public, private-app, private-db) across two AZs in `ap-southea
 
 This is the network foundation for later labs (CMP-01 compute, NET-03 Session Manager and VPC endpoints) and for PRJ-1. TF-05 will refactor this code into a reusable module.
 
+> Since TF-05 this folder calls the reusable module in [`modules/vpc`](../../modules/vpc). See [`terraform/05-modules`](../../terraform/05-modules) for the refactor.
+
 ## Architecture
 
 | Tier | ap-southeast-1a | ap-southeast-1b | Summary CIDR | Route to internet |
